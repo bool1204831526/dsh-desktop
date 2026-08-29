@@ -1,0 +1,4 @@
+# my harness 桌面壳: 在 DSH 设置面板里新增「界面设置」页
+- insert:
+    - id: dsh-desktop-interface
+      name: 'dsh-desktop-interface'

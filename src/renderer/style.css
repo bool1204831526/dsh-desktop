@@ -1,0 +1,66 @@
+/* dsh-desktop 加载页样式 —— 想改桌面壳外观就改这里 */
+:root {
+  --bg: #0f1117;
+  --card: #1a1d27;
+  --text: #e6e9f2;
+  --muted: #8b91a7;
+  --accent: #4f8cff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+.stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  text-align: center;
+  padding: 48px 64px;
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.logo {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--accent), #7a5cff);
+  color: #fff;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 64px;
+  letter-spacing: 1px;
+}
+
+h1 { font-size: 20px; margin-bottom: 12px; }
+
+.status { color: var(--muted); font-size: 14px; min-height: 20px; }
+.detail { color: var(--muted); font-size: 12px; margin-top: 8px; max-width: 420px; word-break: break-all; }
+
+.spinner-wrap { margin-top: 20px; height: 28px; }
+.spinner {
+  width: 28px;
+  height: 28px;
+  margin: 0 auto;
+  border: 3px solid rgba(255, 255, 255, 0.12);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+.stage.done .spinner-wrap { display: none; }
+.stage.error .spinner-wrap { display: none; }
+.stage.error .status { color: #ff6b6b; }
+
+@keyframes spin { to { transform: rotate(360deg); } }

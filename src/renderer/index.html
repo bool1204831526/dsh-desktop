@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'" />
+  <title>my harness</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <div class="card">
+      <div class="logo">DSH</div>
+      <h1>my harness</h1>
+      <!-- 状态文案由 renderer.js 更新 -->
+      <p id="status" class="status">正在检测后端…</p>
+      <div id="detail" class="detail"></div>
+      <!-- 加载指示器 -->
+      <div class="spinner-wrap"><div class="spinner"></div></div>
+    </div>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>
